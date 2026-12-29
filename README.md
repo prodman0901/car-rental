@@ -62,3 +62,25 @@ Assuming 600 km of driving, a real-world 16 km/l petrol hatchback and about ₹1
 ## Reproduce
 `python3 scripts/zoomcar_scrape.py` then `python3 scripts/analyze.py`. Raw data: `data/`.
 Caveats: the scrape used Zoomcar's public search API. No account was logged in and nothing was booked.
+
+## Addendum: local providers, Google Maps, search and social (all UNVERIFIED for your dates)
+None of these showed live availability for 31 Dec to 3 Jan, so **none is a confirmed booking**. They are listed rate cards and posts. Local operators usually confirm availability and any New Year surcharge only by phone or WhatsApp.
+
+Approximate cost for a 90-hour trip, billed as 4 days where the operator quotes per day (my estimate, not a quote):
+
+| Provider (Google rating) | Car | Quoted rate | Km | Est. trip (4 days) | Notes |
+|---|---|---|---|---|---|
+| RD Travels Self Drive (Instagram post, 20 Sep 2026) | Swift (also Ertiga, City, Thar) | from ₹110/hr | 350 km per 24 h | about ₹9,900 if billed hourly for 90 h | Phone 9591333206. "Starting at" price, no deposit stated. |
+| Next Mile Self Drive, Hulimavu (5.0, 83 reviews; selfdrivecars.org) | Baleno diesel 2016 | ₹2,800/day | 350 km/day | about ₹11,200 | Listed price. Deposit and NYE surcharge not shown. |
+| Next Mile | Baleno 2025 / Glanza 2025 | ₹3,000/day | 350 km/day | about ₹12,000 | Glanza is the automatic candidate to confirm. |
+| SelfDriveBLR (5.0, 9 reviews) | Baleno / Swift / i20 | ₹1,999-2,800/day | 100 km/day in a snippet; ₹10/km extra | about ₹8,000-11,200 | ₹5,000 refundable deposit per a snippet. The 100 km/day limit is a low allowance. |
+| Zing Car, HSR (3.9, 466 reviews) | Swift, i20, Glanza and more | price not shown | 250 km/day, ₹10/km, ₹150/hr extra | n/a | Price only after booking. |
+| OnRoadz (4.0, 640 reviews) | Swift/Tiago | blog says ₹899-1,550/day "dry" | not stated | n/a | The blog warns that insurance, platform fees and fuel add to the advertised rate. |
+| Flio (Facebook reel, 23 Dec 2026) | Creta, Thar, Scorpio N, Innova | not shown | up to 300 km/day | n/a | SUVs only. |
+| Floomcar (Facebook reel, 19 Dec 2026) | Exter, Grand Vitara, Ertiga, Innova Crysta | "Christmas and New Year packages", no price | not stated | n/a | Phone 7899089991. |
+
+Zoomcar also ran a "YEAREND50" 50% off promo (10-20 Dec). It had expired before your dates, and the live prices above already reflect your dates.
+
+Google Maps found about 50 local self-drive businesses in Bengaluru. Best rated with many reviews: A.M Self Drive Cars (4.7, 664), Mera Gaadi (4.4, 644), TS Drives (4.7, 419), Self drive cars rental ds (4.9, 242), A J Carz (4.9, 98). Their websites did not load from this network, so their rates are unknown.
+
+Takeaway: local operators advertise around ₹2,000-3,000/day for hatchbacks. Over 4 days that is roughly ₹8,000-12,000, but km allowances are often 250-350 per day, and none has confirmed NYE availability or pricing. Call the top 3-4 with the exact dates and ask for an all-in quote.
